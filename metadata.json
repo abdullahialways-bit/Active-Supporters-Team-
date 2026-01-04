@@ -1,0 +1,8 @@
+{
+  "name": "Active Supporters",
+  "description": "A comprehensive political and foundation platform for Adamawa State supporters, featuring LGA-specific registration, secure authentication, and a robust community communication suite.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
